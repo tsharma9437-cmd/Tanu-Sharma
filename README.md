@@ -35,8 +35,8 @@ Projects coming soon! I am currently working on building practical projects.
 - Power BI Dashboards
 
 ## 📫 Contact Information
-- Email: Your professional email
-- GitHub: Your GitHub profile link
+- Email: tsharma9437@gmail.com
+- GitHub: [My GitHub Profile]
 
 ---
 ⭐ Thank you for visiting my profile!
